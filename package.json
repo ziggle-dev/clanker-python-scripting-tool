@@ -1,0 +1,47 @@
+{
+  "name": "@ziggler/clanker-create-todo-list",
+  "version": "1.0.0",
+  "description": "Create a new todo list for planning and tracking tasks in Clanker",
+  "type": "module",
+  "main": "src/index.ts",
+  "author": {
+    "name": "Ziggler",
+    "email": "support@ziggler.dev",
+    "github": "ziggle-dev"
+  },
+  "repository": "https://github.com/ziggle-dev/clanker-create-todo-list",
+  "license": "MIT",
+  "clanker": {
+    "category": "Task",
+    "capabilities": [],
+    "tags": [
+      "todo",
+      "task",
+      "planning",
+      "tracking"
+    ],
+    "minVersion": "0.1.34"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests yet\"",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "peerDependencies": {
+    "ink": "*",
+    "react": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "ink": "^6.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@ziggler/clanker": "^0.1.34"
+  }
+}
